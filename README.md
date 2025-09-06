@@ -15,6 +15,10 @@ In summary, the Schema defines the following JSON Object:
 * **attributes**
     * { Object containing html **attributename** : *attribute value* entries }
         * See the following subsection for a note on values
+* **constants**
+    * { Object whose properties will be mapped directly to their values when an equation string matches the property name exactly }
+      * Property names must start with a letter or underscore and only be made up of letters, numbers, and underscore
+      * values must be strings
 * **equations**
     * { Object containing Variable Objects whose key is the Variable's **name** }
         * Variable Objects require **name** and **value** entries

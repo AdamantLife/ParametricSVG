@@ -56,6 +56,10 @@ function test_variables(){
         console.log("Equation: " + equation);
         try{
             result = evaluateEquation(equation, variables);
+            if(!result.result){
+                throw new Error(result.error);
+            }
+            result = result.value;
         }catch(e){
             if(target !== "error"){
                 console.log("Failed: " + equation);
